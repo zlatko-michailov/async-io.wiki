@@ -1,11 +1,11 @@
-[Overview](overview)  
+[Overview](Overview)  
 
-[The "When Ready" Pattern](whenready)  
-[Async Agent](asyncagent)  
+[The "When Ready" Pattern](WhenReady)  
+[Async Agent](AsyncAgent)  
 
-[Ring Buffer](ringbuffer)  
-[Input Stack Async Agents](input)  
-[Output Stack Async Agents](output)
+[Ring Buffer](RingBuffer)  
+[Input Stack Async Agents](InputStack)  
+[Output Stack Async Agents](OutputStack)
 
-[FAQ](faq)  
+[FAQ](FAQ)  
 
