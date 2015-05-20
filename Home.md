@@ -2,6 +2,6 @@
 [The "When Ready" Pattern](whenready)  
 [Async Agent](asyncagent)  
 [Ring Buffer](ringbuffer)  
-[Input Stack Agents](input)  
-[Output Stack Agents](output)  
+[Input Stack Async Agents](input)  
+[Output Stack Async Agents](output)  
 
