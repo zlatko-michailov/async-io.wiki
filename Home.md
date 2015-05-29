@@ -1,11 +1,4 @@
-[Overview](Overview)  
-
-[The "When Ready" Pattern](WhenReady)  
-[Async Agent](AsyncAgent)  
-
-[Ring Buffer](RingBuffer)  
-[Input Stack Async Agents](InputStack)  
-[Output Stack Async Agents](OutputStack)
+[Documentation](../tree/master/docs)  
 
 [FAQ](FAQ)  
 
